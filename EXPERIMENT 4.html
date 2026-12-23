@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotel Room Booking Form</title>
+  <style>
+    body {
+      font-family: "Times New Roman", serif;
+      background: #f5f5f5;
+      display: flex;
+      justify-content: center;
+      padding: 30px;
+    }
+    .booking-box {
+      background: #fff;
+      border: 2px solid #222;
+      padding: 25px 35px;
+      width: 460px;
+    }
+    h1 {
+      text-align: center;
+      margin-top: 0;
+    }
+    .row {
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .row.column {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    label {
+      font-weight: bold;
+    }
+    input, select, textarea {
+      padding: 6px;
+      font-size: 14px;
+    }
+    input[type="text"], input[type="email"], input[type="tel"], select {
+      width: 240px;
+    }
+    input[type="number"] {
+      width: 90px;
+    }
+    textarea {
+      width: 100%;
+      height: 80px;
+      resize: vertical;
+      box-sizing: border-box;
+    }
+    .actions {
+      text-align: center;
+      margin-top: 16px;
+    }
+    button {
+      padding: 6px 14px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="booking-box">
+    <h1>Hotel Room Booking Form</h1>
+    <form action="#" method="post">
+      <div class="row">
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required />
+      </div>
+
+      <div class="row">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+
+      <div class="row">
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" required />
+      </div>
+
+      <div class="row">
+        <label for="checkin">Check-in Date:</label>
+        <input type="date" id="checkin" name="checkin" required />
+      </div>
+
+      <div class="row">
+        <label for="checkout">Check-out Date:</label>
+        <input type="date" id="checkout" name="checkout" required />
+      </div>
+
+      <div class="row">
+        <label for="room-type">Room Type:</label>
+        <select id="room-type" name="room_type">
+          <option value="single" selected>Single Room</option>
+          <option value="double">Double Room</option>
+          <option value="deluxe">Deluxe Room</option>
+          <option value="suite">Suite</option>
+        </select>
+      </div>
+
+      <div class="row">
+        <label for="guests">Number of Guests:</label>
+        <input type="number" id="guests" name="guests" min="1" max="10" required />
+      </div>
+
+      <div class="row column">
+        <label for="requests" style="text-align: center; margin-bottom: 6px;">Special Requests:</label>
+        <textarea id="requests" name="requests"></textarea>
+      </div>
+
+      <div class="actions">
+        <button type="submit">Book Now</button>
+        <button type="reset">Reset Form</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
