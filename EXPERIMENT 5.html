@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Registration Form</title>
+  <style>
+    body {
+      font-family: "Times New Roman", serif;
+      margin: 0;
+      padding: 24px;
+      background: #fff;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    form {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .field {
+      margin-bottom: 12px;
+    }
+    label.heading {
+      display: inline-block;
+      min-width: 95px;
+      vertical-align: top;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="tel"],
+    select,
+    textarea {
+      padding: 5px 8px;
+      border: 1px solid #999;
+      font-size: 14px;
+    }
+    textarea {
+      display: block;
+      margin-top: 6px;
+      width: 260px;
+      height: 75px;
+    }
+    .buttons {
+      margin-top: 14px;
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 16px;
+      border-top: 1px solid #ddd;
+      text-align: center;
+      font-size: 13px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <h1>Student Registration Form</h1>
+
+  <form action="submit.html" method="post">
+    <div class="field">
+      <label class="heading" for="name">Full Name:</label>
+      <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+    </div>
+
+    <div class="field">
+      <label class="heading" for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Enter valid email address" required />
+    </div>
+
+    <div class="field">
+      <label class="heading" for="password">Password:</label>
+      <input type="password" id="password" name="password" placeholder="Enter password" required />
+    </div>
+
+    <div class="field">
+      <span class="heading">Gender:</span>
+      <label><input type="radio" name="gender" value="Male" required /> Male</label>
+      <label><input type="radio" name="gender" value="Female" /> Female</label>
+      <label><input type="radio" name="gender" value="Other" /> Other</label>
+    </div>
+
+    <div class="field">
+      <label class="heading" for="course">Course:</label>
+      <select id="course" name="course" required>
+        <option value="">-- Select Course --</option>
+        <option value="B.Tech CSE">B.Tech CSE</option>
+        <option value="B.Tech IT">B.Tech IT</option>
+        <option value="B.Tech ECE">B.Tech ECE</option>
+        <option value="BCA">BCA</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label class="heading" for="contact">Contact No:</label>
+      <input type="tel" id="contact" name="contact" placeholder="Enter phone number" required />
+    </div>
+
+    <div class="field">
+      <label for="address">Address:</label>
+      <textarea id="address" name="address" placeholder="Enter your address" required></textarea>
+    </div>
+
+    <div class="buttons">
+      <button type="submit">Register</button>
+      <button type="reset">Clear</button>
+    </div>
+  </form>
+  <footer><h4>  
+    <p align="center">Anurag Singh<br>
+    2026B01010305
+  </h4></footer>
+
+  <hr>
+  <p align="center">&copy; 2025 Student Registration Portal</p>
+  
+</body>
+</html>
